@@ -1,0 +1,9 @@
+*.bak
+secrets.yml
+secrets.yaml
+.env
+.DS_Store
+/bin/
+*.p12
+*.jks
+.claude

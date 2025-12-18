@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<Values version="2.0">
+  <value name="node_type">webMethods/trigger</value>
+  <value name="node_subtype">unknown</value>
+  <value name="node_nsName">obsKafkaDemo.trigger:partyTrigger</value>
+  <value name="node_pkg">obsKafkaDemo</value>
+  <value name="node_comment"></value>
+  <value name="is_public">false</value>
+  <value name="displayName"></value>
+  <value name="favorite"></value>
+  <value name="tags"></value>
+  <value name="since"></value>
+  <value name="deprecated"></value>
+  <value name="is_visible"></value>
+  <value name="trigger_type">streaming-trigger</value>
+  <record name="trigger" javaclass="com.wm.util.Values">
+    <value name="auditOption">0</value>
+    <record name="auditSettings" javaclass="com.wm.util.Values">
+      <value name="document_data">0</value>
+      <value name="startExecution">false</value>
+      <value name="stopExecution">false</value>
+      <value name="onError">true</value>
+    </record>
+    <value name="uniqueId">5caJ3VAyj1xkg4RBFAH9PlqAGAI=</value>
+    <value name="executeUser">Administrator</value>
+    <value name="maxConsumers">1</value>
+    <value name="minConsumers">1</value>
+    <value name="consumerExpansionDelay">60000</value>
+    <value name="consumerExpansionDelayUnit">MILLISECONDS</value>
+    <value name="consumerCleanupDelay">120000</value>
+    <value name="consumerCleanupDelayUnit">MILLISECONDS</value>
+    <null name="clientId"/>
+    <value name="commitMode">CLIENT_ASYNC</value>
+    <value name="useParallelStreams">false</value>
+    <value name="onDisconnect">ROLLBACK</value>
+    <value name="pollingInterval">5000</value>
+    <value name="pollingIntervalUnit">MILLISECONDS</value>
+    <number name="pollingRequestSize" type="Integer">100</number>
+    <value name="aliasName">obsKafkaDemo_kafka_streaming</value>
+    <Boolean name="enabled">true</Boolean>
+    <value name="transientFailureAction">NONE</value>
+    <value name="failureAction">NONE</value>
+    <null name="resourceMonitorSvc"/>
+    <array name="source" type="record" depth="1">
+      <record javaclass="com.wm.util.Values">
+        <value name="label">stream</value>
+        <value name="referenceId">PartyEvent</value>
+      </record>
+    </array>
+    <record name="window" javaclass="com.wm.util.Values">
+      <value name="type">SINGLE_EVENT</value>
+      <record name="parameters" javaclass="com.wm.util.Values">
+      </record>
+    </record>
+    <array name="process" type="record" depth="1">
+      <record javaclass="com.wm.util.Values">
+        <value name="processId">stream</value>
+        <array name="intermediate" type="record" depth="1">
+        </array>
+        <array name="terminal" type="record" depth="1">
+        </array>
+      </record>
+    </array>
+    <record name="target" javaclass="com.wm.util.Values">
+      <value name="type">INVOKE_SERVICE</value>
+      <record name="parameters" javaclass="com.wm.util.Values">
+        <array name="nameValue" type="record" depth="1">
+          <record javaclass="com.wm.util.Values">
+            <value name="name">serviceName</value>
+            <value name="value">obsKafkaDemo.trigger.partyTrigger_:stream_target</value>
+          </record>
+        </array>
+        <value name="serviceName">obsKafkaDemo.trigger.partyTrigger_:stream_target</value>
+      </record>
+    </record>
+  </record>
+</Values>
